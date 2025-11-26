@@ -1,0 +1,25 @@
+*{
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primaryOrange: #EA7727;
+  --secondaryGray: #5C6574;
+  --secondaryDark: #101821;
+  --alertsGreen: #004E05;
+  --alertsRed: #770000;
+  --neutralWhite: #FFF;
+
+  --font-size-h1: 60px;
+  --font-size-h2: 48px;
+  --font-size-h3: 28px;
+  --font-size-h4: 22px;
+  --font-size-button: 20px;
+  --font-size-body: 16px;
+
+  --font-family-title: "David Libre", serif;
+  --font-family-body: "Inter", sans-serif;
+}

@@ -1,0 +1,25 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px, 51px;
+}
+
+.nav-header {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-header a {
+    text-decoration: none;
+    color: var(--secondaryDark);
+    font-family: var(--font-family-body);
+}
+
+.container-btn-header a {
+    background-color:  var(--primaryOrange);
+    padding: 15px 30px;
+    border-radius: 15px 3px;
+    color: var(--neutralWhite);
+    text-decoration: none;
+}

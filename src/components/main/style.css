@@ -1,0 +1,51 @@
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.content-main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.content-main h1{
+    font-size: var(--font-size-h1);
+    width: 562px;
+    font-family: var(--font-family-title);
+}
+
+.content-main h1 span{
+    color: var(--primaryOrange);
+}
+
+.content-main p{
+    color: var(--secondaryGray);
+    width: 544px;
+    font-family: var(--font-family-body);
+    line-height: 30px;
+}
+
+.container-btn-main{
+    display: flex;
+    gap: 20px;
+}
+
+.btn-primary, .btn-secondary{
+    padding: 12px 30px;
+    border-radius: 15px 3px;
+    color: var(--neutralWhite);
+    text-decoration: none;
+    font-family: var(--font-family-title);
+    font-size: var(--font-size-button);    
+}
+
+.btn-primary{
+    background-color: var(--primaryOrange);
+}
+
+.btn-secondary{
+    background-color: var(--secondaryDark);
+}
